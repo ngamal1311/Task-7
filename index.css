@@ -1,0 +1,20 @@
+h1 {
+    color: red;
+}
+p {
+    color: yellow;
+}
+.box {
+    width: 50px;
+    height: 20px;
+    background-color: gray;
+}
+#main {
+    color: #ff0000;
+}
+.same {
+    color: rgb(0, 0, 255);
+}
+#unique {
+    color: rgb(255, 0, 255, 0.9);
+}
